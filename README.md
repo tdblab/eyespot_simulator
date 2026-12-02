@@ -19,11 +19,8 @@ The simulator models a 5-gene regulatory network governing eyespot formation acr
 * **Receptor Feedback:** Frizzled4 (`Fz4`), providing dynamic spatial patterning control.
 * **Downstream Target TFs:** Spalt (`S`) and Antennapedia (`Antp`), executing color-pattern readout cell-autonomously.
 
-📄 **[Read the Full Mathematical Documentation & Network Architecture (PDF)](#)** *(Link your PDF here)*
 
-<img width="738" height="638" alt="Presentation1" src="https://github.com/user-attachments/assets/d3122d17-529a-48c2-b3cd-21e788671193" />
-
-
+<img width="7177" height="8581" alt="fig7 - Copy" src="https://github.com/user-attachments/assets/24d30c72-cb53-4483-a8ff-88b3b4d7faf2" />
 
 
 ---
