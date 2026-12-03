@@ -25,6 +25,12 @@ The simulator models a 5-gene regulatory network governing eyespot formation acr
 
 ---
 
+<img width="940" height="498" alt="image" src="https://github.com/user-attachments/assets/0f3d6c24-694a-4a43-b849-fe717850dc33" />
+
+
+
+---
+
 ## 🚀 Features
 
 * **Interactive CRISPR Clone Engine:** Select from preset somatic clone topologies (`Center`, `Diagonal`, `Corner`, `Full`) or custom configurations.
