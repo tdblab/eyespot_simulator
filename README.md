@@ -4,11 +4,6 @@ An interactive *in silico* CRISPR clone engine and reaction-diffusion simulator 
 
 This tool bridges mathematical modeling (JAX-accelerated PDE solvers) with modern EvoDevo biology, allowing researchers to simulate cell-autonomous and non-cell-autonomous somatic mosaic knockouts within a multi-gene regulatory network.
 
-
-<img width="1870" height="990" alt="simulation_output" src="https://github.com/user-attachments/assets/2fe22e71-f7c6-4362-b99b-4998cc1be200" />
-
-
-
 ---
 
 ## 🧬 Network Architecture & Mathematical Model
@@ -25,9 +20,24 @@ The simulator models a 5-gene regulatory network governing eyespot formation acr
 
 ---
 
-<img width="940" height="498" alt="image" src="https://github.com/user-attachments/assets/0f3d6c24-694a-4a43-b849-fe717850dc33" />
+<img width="1870" height="990" alt="Simulation_1" src="https://github.com/user-attachments/assets/e83d607b-5030-40ad-8b14-8f552d09ceef" />
+
+Simulation 1: Reaction-diffusion simulation of wild-type (WT) eyespot development. Spatial heatmaps show the distribution of the Wg and Dpp morphogen modules, Distal-less (Dll), frizzled4 (Fz4), Spalt (S), and Antennapedia (Antp) across the simulated wing sector. The local coupling field reff is shown at bottom right, maximal distally and clamped proximally beyond the competency boundary. The final panel displays 1D centerline profiles of Dll, Spalt, Antp and Fz4 along the proximodistal axis.
 
 
+<img width="1870" height="990" alt="Simulation_2" src="https://github.com/user-attachments/assets/7c334bed-d6d1-46f2-8563-73f4cf62e9a0" />
+
+Simulation 2: Reaction-diffusion simulation of a global fz4 knockout. Panels as in Simulation 1. With Fz4 absent, the local coupling field reff is uniform at rmax across the entire domain, removing the proximal competency boundary and permitting a second focus to nucleate proximally; the centerline profiles show two separate centers. 
+
+<img width="1870" height="990" alt="Simulation_3" src="https://github.com/user-attachments/assets/dce24f4a-a850-4193-9af7-1a1cc72176eb" />
+
+Simulation 3: Reaction-diffusion simulation of a spalt clone spanning the eyespot center. Panels as in Simulation 1. A spalt clone transecting the center splits the Spalt and Antp domains and depletes Dll expression in the central clonal zone, splitting the focus. 
+
+
+<img width="1870" height="990" alt="Simulation_4" src="https://github.com/user-attachments/assets/11965ee5-789e-48ca-8df2-623c4ba381d0" />
+
+
+Simulation 4: Reaction-diffusion simulation of a complete spalt knockout. Panels as in Simulation 1. Complete loss of Spalt abolishes the eyespot center. 
 
 ---
 
